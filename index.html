@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="script/p5.min.js"></script>
+    <script src="script/p5.dom.min.js"></script>
+    <script src="script/p5.sound.min.js"></script>
+    <link rel="stylesheet" href="src/style/style.css" />
+    <title>Freeway</title>
+  </head>
+  <body>
+    <div class="container">
+       
+      <main>
+        <h1>
+          <span>F</span><span>r</span><span>e</span><span>e</span><span>w</span
+          ><span>a</span><span>y</span>
+        </h1>
+        <div class="container-btn">
+          <button onclick="abrirModal(modalInstrucoes)" class="btn">
+            como jogar
+          </button>
+          <button onclick="abrirModal(modalDificuldade)" class="btn">
+            Dificuldade
+          </button>
+        </div>
+        <div id="modalDificuldade" class="modal">
+          <div class="modal-content">
+            <h2>Dificuldade</h2>
+            <div class="container-btn-dificuldade">
+              <button id="btnFacil" class="btn btn-dificuldade" onclick="facil()">
+                Facil
+              </button>
+              <button id="btnMedio" class="btn btn-dificuldade" onclick="medio()">
+                Médio
+              </button>
+              <button id="btnDificil" class="btn btn-dificuldade" onclick="dificil()">
+                Difícil
+              </button>
+            </div>
+            <span onclick="fecharModal(modalDificuldade)" class="fechar-modal"
+              >Fechar</span
+            >
+          </div>
+        </div>
+        <div id="modalInstrucoes" class="modal">
+          <div class="modal-content">
+            <h2>Instruções de Jogo</h2>
+            <p class="texto-modal">
+              Utilize as setas do teclado
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                fill="none"
+                viewBox="0 0 24 24"
+                stroke-width="0.5"
+                stroke="currentColor"
+                class="size"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  d="M3 7.5 7.5 3m0 0L12 7.5M7.5 3v13.5m13.5 0L16.5 21m0 0L12 16.5m4.5 4.5V7.5"
+                />
+              </svg>
+              para mover o personagem, selecione a dificuldade e divirta-se.
+            </p>
+            <span onclick="fecharModal(modalInstrucoes)" class="fechar-modal"
+              >Fechar</span
+            >
+          </div>
+        </div>
+        <div id="modalInicialContainer" class="modal">
+          <div id="modalInicial" class="modal-content modalInicial">
+            <h2 class="titleModalInicial">Freeway</h2>
+            <p class="textoModalInicial">Bem-vindo ao Freeway! releitura do jogo classico do atari como projeto pessoal, espero que você se divirta!</p>
+            
+            <span onclick="fecharModal(document.getElementById('modalInicialContainer'))" class="fechar-modal"
+              >Fechar</span>
+          </div>
+        </div>
+      </main>
+      <div id="jogo" class="jogo">
+        <script src="script/sketch.js"></script>
+        <script src="script/imagens.js"></script>
+        <script src="script/ator.js"></script>
+        <script src="script/carro.js"></script>
+        <script src="script/p5.collide2d.js"></script>
+        <script src="script/script.js"></script>
+      </div>
+    </div>
+  </body>
+</html>
